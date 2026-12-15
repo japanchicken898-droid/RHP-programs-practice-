@@ -21,9 +21,9 @@ class Solution {
         }
         grid[row][col]='0';
         int[][] dir= new int[][]{{1,0},{0,1},{-1,0},{0,-1}};
-        for(int[] d: dir){
-
-            dfs(row+d[0],col+d[1],grid);
-        }
+        dfs(row+1,col,grid);
+        dfs(row-1,col,grid);
+        dfs(row,col+1,grid);
+        dfs(row,col-1,grid);
     }
 }
